@@ -66,9 +66,9 @@ Adding subcategories:
 
     ORGANIZERSUBCATEGORY:NEEDS[]
     {
-    // for [used for]
-    name = 
-    Label = #LOC_VABOrganizer_Subcategory_    // 
-    Priority = 
-    CategoryPriority = 
+      // for [used for]
+      name = 
+      Label = #LOC_VABOrganizer_Subcategory_    // 
+      Priority = 
+      CategoryPriority = 
     }
