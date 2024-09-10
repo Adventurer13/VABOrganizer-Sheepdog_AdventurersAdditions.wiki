@@ -1,6 +1,6 @@
 The VAB Organizer patch templates I use when making patches.
 
-Adding parts to subcategories:
+Adding parts to subcategories: 
 
     // Config for [mod name] Parts
 
@@ -8,10 +8,10 @@ Adding parts to subcategories:
     ///--------------
     @PART[]:NEEDS[]
     {
-        %VABORGANIZER
-        {
-            %organizerSubcategory = 
-        }
+    	%VABORGANIZER
+    	{
+    		%organizerSubcategory = 
+    	}
     }
 
     /// Cargo
@@ -66,9 +66,9 @@ Adding subcategories:
 
     ORGANIZERSUBCATEGORY:NEEDS[]
     {
-      // for [used for]
-      name = 
-      Label = #LOC_VABOrganizer_Subcategory_    // 
-      Priority = 
-      CategoryPriority = 
+    	// for [used for]
+    	name = 
+    	Label = #LOC_VABOrganizer_Subcategory_	// 
+    	Priority = 
+    	CategoryPriority = 
     }
