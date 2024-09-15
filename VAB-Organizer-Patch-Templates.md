@@ -69,7 +69,7 @@ Adding subcategories:
     {
     	// for [used for]
     	name = 
-    	Label = #LOC_VABOrganizer_Subcategory_	// 
+    	Label = #LOC_[Your mod]_Subcategory_	// 
     	Priority = 
     	CategoryPriority = 
     }
