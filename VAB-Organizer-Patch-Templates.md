@@ -64,7 +64,7 @@ Adding subcategories:
 
     // Additional subcategories for [mod name] parts
     
-    // Used by 
+    // Used by [mod name]
     ORGANIZERSUBCATEGORY:NEEDS[]
     {
     	// for [used for]
