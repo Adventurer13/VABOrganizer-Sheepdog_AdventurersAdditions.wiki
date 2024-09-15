@@ -73,3 +73,17 @@ Adding subcategories:
     	Priority = 
     	CategoryPriority = 
     }
+
+
+Adding bulkhead tags:
+
+    // Additional bulkhead tags for [mod name]
+    /// Cylinders
+    ORGANIZERBULKHEAD:NEEDS[]
+    {
+    	name = 
+    	Size = 
+    	Label = #LOC_[Your mod]_Bulkhead_   // 
+    	Color = %R, %G, %B
+    }
+    /// Weird
