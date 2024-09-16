@@ -8,10 +8,10 @@ Adding parts to subcategories:
     ///--------------
     @PART[]:NEEDS[]
     {
-    	%VABORGANIZER
-    	{
-    		%organizerSubcategory = 
-    	}
+        %VABORGANIZER
+        {
+            %organizerSubcategory = 
+        }
     }
 
     /// Cargo
@@ -67,11 +67,11 @@ Adding subcategories:
     // Used by [mod name]
     ORGANIZERSUBCATEGORY:NEEDS[]
     {
-    	// for [used for]
-    	name = 
-    	Label = #LOC_[Your mod]_Subcategory_	// 
-    	Priority = 
-    	CategoryPriority = 
+        // for [used for]
+        name = 
+        Label = #LOC_[Your mod]_Subcategory_    // 
+        Priority = 
+        CategoryPriority = 
     }
 
 
@@ -81,9 +81,9 @@ Adding bulkhead tags:
     /// Cylinders
     ORGANIZERBULKHEAD:NEEDS[]
     {
-    	name = 
-    	Size = 
-    	Label = #LOC_[Your mod]_Bulkhead_   // 
-    	Color = %R, %G, %B
+        name = 
+        Size = 
+        Label = #LOC_[Your mod]_Bulkhead_    // 
+        Color = %R, %G, %B
     }
     /// Weird
