@@ -1,6 +1,6 @@
 The VAB Organizer patch templates I use when making patches.
 
-Adding parts to subcategories: 
+## Adding parts to subcategories: 
 
     // Config for [mod name] Parts
 
@@ -60,7 +60,7 @@ Adding parts to subcategories:
     /// -------------
     
 
-Adding subcategories:
+## Adding subcategories:
 
     // Additional subcategories for [mod name] parts
     
@@ -75,7 +75,7 @@ Adding subcategories:
     }
 
 
-Adding bulkhead tags:
+## Adding bulkhead tags:
 
     // Additional bulkhead tags for [mod name]
     /// Cylinders
