@@ -4,7 +4,7 @@
 
 To start, the `FOR` directive uses a `[modname]` and is not checked within [Module Manager](https://github.com/sarbian/ModuleManager) whether that `modname` is an actual existing mod. This can potentially cause some problems if `FOR` is used frivolously.
 
-Safe uses of the `FOR` directive in patches are as follows:
+### Safe uses of the `FOR` directive in patches are as follows:
 - When the patches are distributed with the `modname`, so the mod and patch are both included together.
 - When `modname` is a dependency of a different `modname` the patches are being distributed with, so both mods are required to be used.
 
