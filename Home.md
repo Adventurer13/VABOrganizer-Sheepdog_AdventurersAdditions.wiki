@@ -1,1 +1,1 @@
-Welcome to the VABOrganizer-Sheepdog_AdventurersAdditions wiki!
+Welcome to the wiki of various information for my [Module Manager](https://github.com/sarbian/ModuleManager) patches for [VABOrganizer-Sheepdog](https://github.com/Sheepdog2142/VABOrganizer-Sheepdog)!
